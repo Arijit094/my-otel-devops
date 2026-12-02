@@ -1,0 +1,34 @@
+# Version control & CI/CD
+.git
+.gitignore
+.github
+
+# Documentation & IDE files
+*.md
+docs/
+.idea/
+.vscode/
+*.iml
+
+# Infrastructure & GitOps manifests (changes shouldn't bust image cache)
+terraform/
+helm/
+kustomize/
+k8s/
+argocd/
+monitoring/
+
+# Local build outputs & caches
+**/.gradle/
+**/build/
+**/target/
+**/bin/
+**/node_modules/
+**/__pycache__/
+**/*.pyc
+
+# Secrets & local env files
+.env*
+*.pem
+*.key
+*.tfvars
